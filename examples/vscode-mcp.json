@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "buildium": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/buildium"
+    },
+    "autodesk-construction-cloud": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/autodesk-construction-cloud"
+    },
+    "guesty": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/guesty"
+    }
+  }
+}
