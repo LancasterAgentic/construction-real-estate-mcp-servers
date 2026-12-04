@@ -1,19 +1,19 @@
-# Construction & Real Estate MCP Servers for ChatGPT, Claude & Gemini (4,105 Software Tools)
+# Construction & Real Estate MCP Servers for ChatGPT, Claude & Gemini (5,343 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/LICENSE)
 
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **4,105 construction management, estimating, property management, and real estate software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **5,343 construction management, estimating, property management, and real estate software** over stateless remote Streamable HTTP MCP.
 
-Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,877** clean deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Website & Full Catalog (167,877 Tools):** [https://universalmcp.app](https://universalmcp.app)
 - **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
+- **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/catalog.json)
 - **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
@@ -40,30 +40,35 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,60
 
 ---
 
-## Browse All 4,105 Construction & Real Estate MCP Servers (18 Shards)
+## Browse All 5,343 Construction & Real Estate MCP Servers (23 Shards)
 
-Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](./stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints without truncation:
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under `stacks/` (starting at [`stacks/part-001.md`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-001.md)) so GitHub and search crawlers index 100% of endpoints via crawlable `/blob/main/` links without truncation:
 
 | Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
 |---|---:|---|---:|---|
-| **Part 001** | 241 | `101` to `Ashutosh Vijay` | 60.1 KB | [Browse 241 Tools](./stacks/part-001.md) |
-| **Part 002** | 240 | `Asistn` to `Bridgeline` | 60.1 KB | [Browse 240 Tools](./stacks/part-002.md) |
-| **Part 003** | 241 | `Bridgit Technologies` to `Cloudscaff` | 60.0 KB | [Browse 241 Tools](./stacks/part-003.md) |
-| **Part 004** | 236 | `Clough` to `DBD.de` | 60.0 KB | [Browse 236 Tools](./stacks/part-004.md) |
-| **Part 005** | 241 | `DDTS Diesel technologies` to `ESI-TIK Smart Office` | 60.2 KB | [Browse 241 Tools](./stacks/part-005.md) |
-| **Part 006** | 241 | `Eskatta` to `GeoDataMapper` | 60.1 KB | [Browse 241 Tools](./stacks/part-006.md) |
-| **Part 007** | 242 | `Geoffrey AI` to `iHabitar` | 60.2 KB | [Browse 242 Tools](./stacks/part-007.md) |
-| **Part 008** | 240 | `iHive` to `Landager` | 60.0 KB | [Browse 240 Tools](./stacks/part-008.md) |
-| **Part 009** | 241 | `Landeo` to `MLCS3` | 60.0 KB | [Browse 241 Tools](./stacks/part-009.md) |
-| **Part 010** | 239 | `MLSImport` to `Optim'BTP` | 60.0 KB | [Browse 239 Tools](./stacks/part-010.md) |
-| **Part 011** | 239 | `Optima Pest Control` to `Prewalk` | 60.2 KB | [Browse 239 Tools](./stacks/part-011.md) |
-| **Part 012** | 242 | `PriceHubble` to `RealAd` | 60.2 KB | [Browse 242 Tools](./stacks/part-012.md) |
-| **Part 013** | 242 | `RealAdvisor` to `S.O.S. Solutions` | 60.0 KB | [Browse 242 Tools](./stacks/part-013.md) |
-| **Part 014** | 239 | `SaaS Core Banking Platform` to `SmartCrew` | 60.1 KB | [Browse 239 Tools](./stacks/part-014.md) |
-| **Part 015** | 241 | `SmartDok` to `Tealdroid` | 60.1 KB | [Browse 241 Tools](./stacks/part-015.md) |
-| **Part 016** | 242 | `TeamGantt` to `Vade` | 60.1 KB | [Browse 242 Tools](./stacks/part-016.md) |
-| **Part 017** | 243 | `VagaFlix` to `ZH-Systems` | 60.1 KB | [Browse 243 Tools](./stacks/part-017.md) |
-| **Part 018** | 15 | `Zig Platform` to `Zé Porteiro` | 5.0 KB | [Browse 15 Tools](./stacks/part-018.md) |
+| **Part 001** | 237 | `0xminds` to `Anakin.io` | 59.8 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-001.md) |
+| **Part 002** | 238 | `AnalysisPlace Excel` to `Bausicht` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-002.md) |
+| **Part 003** | 238 | `bautagebuch` to `BuildFox` | 60.3 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-003.md) |
+| **Part 004** | 240 | `BuildHub` to `ClientBridge` | 60.2 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-004.md) |
+| **Part 005** | 236 | `ClientPay` to `Crewlog` | 60.3 KB | [Browse 236 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-005.md) |
+| **Part 006** | 238 | `Crewscope` to `Domain 6` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-006.md) |
+| **Part 007** | 238 | `Domain Group` to `ExactSquares` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-007.md) |
+| **Part 008** | 239 | `Examen` to `GateKeeperZero` | 60.1 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-008.md) |
+| **Part 009** | 240 | `GatePMS` to `HomeHelp.ai` | 60.3 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-009.md) |
+| **Part 010** | 239 | `homehogs` to `Ipster` | 60.2 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-010.md) |
+| **Part 011** | 240 | `IPv4 Hub` to `Let Nexus` | 60.3 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-011.md) |
+| **Part 012** | 240 | `LetFlowUK` to `MijnVastgoedTotaal` | 60.2 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-012.md) |
+| **Part 013** | 235 | `Mika Software` to `Ntracko` | 60.1 KB | [Browse 235 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-013.md) |
+| **Part 014** | 238 | `Nueworx` to `PermitPal` | 60.2 KB | [Browse 238 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-014.md) |
+| **Part 015** | 237 | `PermitPulseDaily` to `Property Inspection Manager` | 60.0 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-015.md) |
+| **Part 016** | 239 | `Property Maintenance Management Software` to `Rebellions` | 60.2 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-016.md) |
+| **Part 017** | 240 | `ReBillion` to `Routera` | 60.1 KB | [Browse 240 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-017.md) |
+| **Part 018** | 237 | `RouteWrk` to `Sistema Cotar` | 60.2 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-018.md) |
+| **Part 019** | 237 | `Sistema Previx` to `Stoic Software` | 60.3 KB | [Browse 237 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-019.md) |
+| **Part 020** | 239 | `Stomio` to `The Wild` | 60.2 KB | [Browse 239 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-020.md) |
+| **Part 021** | 241 | `ThemeREX` to `Vata Verks` | 60.2 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-021.md) |
+| **Part 022** | 241 | `VATBuild` to `WorkReels` | 60.2 KB | [Browse 241 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-022.md) |
+| **Part 023** | 96 | `WorksiteCore` to `বাড়িওয়ালা Erp` | 25.0 KB | [Browse 96 Tools](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/stacks/part-023.md) |
 
 ---
 
