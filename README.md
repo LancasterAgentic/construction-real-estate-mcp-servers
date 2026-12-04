@@ -1,206 +1,70 @@
-# Free Construction & Real Estate MCP Servers for ChatGPT, Claude & AI Agents
+# Construction & Real Estate MCP Servers for ChatGPT, Claude & Gemini (4,105 Software Tools)
 
-[![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
+[![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
+[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Free Construction & Real Estate MCP Servers for ChatGPT, Claude & AI Agents: Connect 186 Construction & Real Estate Apps via Model Context Protocol.**
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **4,105 construction management, estimating, property management, and real estate software** over stateless remote Streamable HTTP MCP.
 
-Connect ChatGPT, Claude, Claude Code, Cursor, VS Code, Windsurf, and AI agents directly to **186 construction management, bidding, subcontractors, commercial real estate, HOA, and property management platforms** over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every endpoint is **100% free for everyone** with view-only defaults, per-user/per-area permissions, and zero stored business records.
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
-- **Flagship Multi-App Hub Endpoint:** `https://api.universalmcp.app/mcp`
-- **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials
-- **Pricing:** **100% free for everyone** (individuals and teams, unlimited apps, unlimited users, no credit card required)
+- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
+- **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
+- **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`ops@universalmcp.app`)
+- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
 
-## Browse All 186 Construction & Real Estate MCP Servers by Stack
+## Featured Construction & Real Estate Software Integrations
 
-Every single construction & real estate integration is organized into fast-loading Markdown tables inside [`stacks/`](./stacks/) so GitHub renders 100% of endpoints with zero truncation:
-
-| Micro-Category Stack | Apps | Top Recognizable Software | Endpoint Table |
-|---|---:|---|---|
-| **Construction, Bidding & Subcontractors** | 57 | Autodesk Construction Cloud, Infor CloudSuite Construction, Sage Construction Management (formerly Corecon), Fieldwire, OpenSpace | [construction-bidding-and-contractors.md](./stacks/construction-bidding-and-contractors.md) |
-| **Real Estate, CRE & Property Management** | 91 | Buildium, AppFolio Association Manager, IBM TRIRIGA, Brivo, Cloudbeds Hospitality Platform | [real-estate-cre-and-property-management.md](./stacks/real-estate-cre-and-property-management.md) |
-| **Construction & Real Estate Platforms** | 38 | Guesty, Brightly (Asset Essentials), JumpCloud, Deltek BST10, Robin | [construction-and-real-estate-platforms.md](./stacks/construction-and-real-estate-platforms.md) |
-
----
-
-## Featured Construction & Real Estate MCP Servers (Quick Preview)
-
-| Software | Auth | Free MCP Endpoint | Official API Docs | Connect Free |
-|---|---|---|---|---|
-| **Buildium** | Bearer Token | `https://api.universalmcp.app/mcp/buildium` | [Vendor Site](https://www.buildium.com) | [Setup Guide](https://universalmcp.app/mcp/buildium) |
-| **Autodesk Construction Cloud** | Bearer Token | `https://api.universalmcp.app/mcp/autodesk-construction-cloud` | BYO API URL | [Setup Guide](https://universalmcp.app/mcp/autodesk-construction-cloud) |
-| **Guesty** | Bearer Token | `https://api.universalmcp.app/mcp/guesty` | BYO API URL | [Setup Guide](https://universalmcp.app/mcp/guesty) |
-| **Brightly (Asset Essentials)** | Bearer Token | `https://api.universalmcp.app/mcp/brightly-asset-essentials` | [Vendor Site](https://www.assetmanagement.siemens.com/) | [Setup Guide](https://universalmcp.app/mcp/brightly-asset-essentials) |
-| **AppFolio Association Manager** | Bearer Token | `https://api.universalmcp.app/mcp/appfolio-association-manager` | [Vendor Site](https://www.appfolio.com) | [Setup Guide](https://universalmcp.app/mcp/appfolio-association-manager) |
-| **JumpCloud** | Bearer Token | `https://api.universalmcp.app/mcp/jumpcloud` | [Vendor Site](https://jumpcloud.com/) | [Setup Guide](https://universalmcp.app/mcp/jumpcloud) |
-| **IBM TRIRIGA** | Bearer Token | `https://api.universalmcp.app/mcp/ibm-tririga` | [Vendor Site](https://www.ibm.com/products/tririga) | [Setup Guide](https://universalmcp.app/mcp/ibm-tririga) |
-| **Brivo** | Bearer Token | `https://api.universalmcp.app/mcp/brivo` | [Vendor Site](https://www.brivo.com) | [Setup Guide](https://universalmcp.app/mcp/brivo) |
-| **Cloudbeds Hospitality Platform** | Bearer Token | `https://api.universalmcp.app/mcp/cloudbeds-hospitality-platform` | [Vendor Site](https://www.cloudbeds.com) | [Setup Guide](https://universalmcp.app/mcp/cloudbeds-hospitality-platform) |
-| **Addigy** | Bearer Token | `https://api.universalmcp.app/mcp/addigy` | [Vendor Site](https://addigy.com/) | [Setup Guide](https://universalmcp.app/mcp/addigy) |
-| **Entrata Property Management OS** | Bearer Token | `https://api.universalmcp.app/mcp/entrata-property-management-os` | [Vendor Site](https://www.entrata.com) | [Setup Guide](https://universalmcp.app/mcp/entrata-property-management-os) |
-| **Infor CloudSuite Construction** | Bearer Token | `https://api.universalmcp.app/mcp/infor-cloudsuite-construction` | [Vendor Site](https://www.infor.com) | [Setup Guide](https://universalmcp.app/mcp/infor-cloudsuite-construction) |
-| **Sage Construction Management (formerly Corecon)** | Bearer Token | `https://api.universalmcp.app/mcp/sage-construction-management-formerly-corecon` | [Vendor Site](https://www.sage.com/en-us/sage-construction/sage-construction-management/) | [Setup Guide](https://universalmcp.app/mcp/sage-construction-management-formerly-corecon) |
-| **Deltek BST10** | Bearer Token | `https://api.universalmcp.app/mcp/deltek-bst10` | [Vendor Site](https://www.deltek.com) | [Setup Guide](https://universalmcp.app/mcp/deltek-bst10) |
-| **Robin** | Bearer Token | `https://api.universalmcp.app/mcp/robin` | [Vendor Site](https://robinpowered.com/) | [Setup Guide](https://universalmcp.app/mcp/robin) |
+| Software | Category | Description | Connect |
+|---|---|---|---|
+| [Procore](https://universalmcp.app/mcp/procore) | Construction & Real Estate | Construction & Real Estate software (procore.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/procore) |
+| [AccuLynx](https://universalmcp.app/mcp/acculynx) | Construction & Real Estate | Construction & Real Estate software (acculynx.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/acculynx) |
+| [Buildertrend](https://universalmcp.app/mcp/buildertrend) | Construction & Real Estate | Construction & Real Estate software (buildertrend.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/buildertrend) |
+| [Dotloop](https://universalmcp.app/mcp/dotloop) | Construction & Real Estate | Track Dotloop real estate loops, closing deadlines, e-signed brokerage documents, and... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/dotloop) |
+| [Sage Construction Management (formerly Corecon)](https://universalmcp.app/mcp/sage-construction-management-formerly-corecon) | Construction & Real Estate | Track construction RFIs, submittals, prime contracts, subcontractor change orders, an... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/sage-construction-management-formerly-corecon) |
+| [Domain Group](https://universalmcp.app/mcp/domain-group) | Construction & Real Estate | Query Australian property listings, auction results, and automated valuations from Do... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/domain-group) |
+| [SentriLock](https://universalmcp.app/mcp/sentrilock) | Construction & Real Estate | Audit SentriLock lockbox access logs, scheduled property showings, and MLS agent perm... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/sentrilock) |
+| [HeyGen](https://universalmcp.app/mcp/heygen) | Construction & Real Estate | Be your best self, every time. Create clear, confident AI videos with your Personal A... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/heygen) |
+| [Heyzine](https://universalmcp.app/mcp/heyzine) | Construction & Real Estate | PDF to flipbook converter. Free, no ads, no watermarks and highly customizable with d... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/heyzine) |
+| [Cloudinary](https://universalmcp.app/mcp/cloudinary) | Construction & Real Estate | Streamline media management and improve user experience by automatically delivering i... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/cloudinary) |
+| [LottieFiles](https://universalmcp.app/mcp/lottiefiles) | Construction & Real Estate | Effortlessly bring the smallest, free, ready-to-use motion graphics for the web, app... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/lottiefiles) |
+| [EliseAI](https://universalmcp.app/mcp/eliseai) | Construction & Real Estate | EliseAI is the industry-leading AI platform transforming both property management and... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/eliseai) |
+| [OpenVPN](https://universalmcp.app/mcp/openvpn) | Construction & Real Estate | Give employees and contractors secure access to just the apps they need. Cloud-delive... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/openvpn) |
+| [Fourthwall](https://universalmcp.app/mcp/fourthwall) | Construction & Real Estate | Launch your online shop with Fourthwall. Create and sell custom products, offer membe... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/fourthwall) |
+| [Taleez](https://universalmcp.app/mcp/taleez) | Construction & Real Estate | Logiciel ATS français pour simplifier vos recrutements. Multidiffusion sur 90+ jobboa... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/taleez) |
 
 ---
 
-## Quickstart Setup by AI Client
+## Browse All 4,105 Construction & Real Estate MCP Servers (18 Shards)
 
-Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked business apps at once, or paste any dedicated endpoint from [`stacks/`](./stacks/) (for example, `https://api.universalmcp.app/mcp/buildium`).
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under [`stacks/`](./stacks/) so GitHub and search crawlers index 100% of endpoints without truncation:
 
-### ChatGPT
-
-1. Open **ChatGPT** and go to **Settings -> Apps & Connectors -> Create** (Developer Mode or Custom Connector).
-2. Enter `Buildium` (or `UniversalMCP`) as the name and paste `https://api.universalmcp.app/mcp/buildium`.
-3. Select **OAuth** authentication, click **Create**, sign in to your UniversalMCP account, and click **Allow**.
-
-### Claude (Web & Desktop)
-
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors -> Add custom connector**.
-2. Name it `Buildium` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/buildium`.
-3. Complete the OAuth 2.0 browser sign-in prompt to enable it across Claude web, desktop, and mobile.
-
-### Claude Code
-
-Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
-
-```bash
-claude mcp add --transport http buildium https://api.universalmcp.app/mcp/buildium
-```
-
-### Cursor
-
-Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "buildium": {
-      "url": "https://api.universalmcp.app/mcp/buildium"
-    },
-    "autodesk-construction-cloud": {
-      "url": "https://api.universalmcp.app/mcp/autodesk-construction-cloud"
-    },
-    "guesty": {
-      "url": "https://api.universalmcp.app/mcp/guesty"
-    }
-  }
-}
-```
-
-### VS Code (GitHub Copilot / MCP)
-
-Add to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
-
-```json
-{
-  "servers": {
-    "universalmcp": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "buildium": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/buildium"
-    },
-    "autodesk-construction-cloud": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/autodesk-construction-cloud"
-    },
-    "guesty": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/guesty"
-    }
-  }
-}
-```
-
-### Windsurf
-
-Add to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "serverUrl": "https://api.universalmcp.app/mcp"
-    }
-  }
-}
-```
+| Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
+|---|---:|---|---:|---|
+| **Part 001** | 241 | `101` to `Ashutosh Vijay` | 60.1 KB | [Browse 241 Tools](./stacks/part-001.md) |
+| **Part 002** | 240 | `Asistn` to `Bridgeline` | 60.1 KB | [Browse 240 Tools](./stacks/part-002.md) |
+| **Part 003** | 241 | `Bridgit Technologies` to `Cloudscaff` | 60.0 KB | [Browse 241 Tools](./stacks/part-003.md) |
+| **Part 004** | 236 | `Clough` to `DBD.de` | 60.0 KB | [Browse 236 Tools](./stacks/part-004.md) |
+| **Part 005** | 241 | `DDTS Diesel technologies` to `ESI-TIK Smart Office` | 60.2 KB | [Browse 241 Tools](./stacks/part-005.md) |
+| **Part 006** | 241 | `Eskatta` to `GeoDataMapper` | 60.1 KB | [Browse 241 Tools](./stacks/part-006.md) |
+| **Part 007** | 242 | `Geoffrey AI` to `iHabitar` | 60.2 KB | [Browse 242 Tools](./stacks/part-007.md) |
+| **Part 008** | 240 | `iHive` to `Landager` | 60.0 KB | [Browse 240 Tools](./stacks/part-008.md) |
+| **Part 009** | 241 | `Landeo` to `MLCS3` | 60.0 KB | [Browse 241 Tools](./stacks/part-009.md) |
+| **Part 010** | 239 | `MLSImport` to `Optim'BTP` | 60.0 KB | [Browse 239 Tools](./stacks/part-010.md) |
+| **Part 011** | 239 | `Optima Pest Control` to `Prewalk` | 60.2 KB | [Browse 239 Tools](./stacks/part-011.md) |
+| **Part 012** | 242 | `PriceHubble` to `RealAd` | 60.2 KB | [Browse 242 Tools](./stacks/part-012.md) |
+| **Part 013** | 242 | `RealAdvisor` to `S.O.S. Solutions` | 60.0 KB | [Browse 242 Tools](./stacks/part-013.md) |
+| **Part 014** | 239 | `SaaS Core Banking Platform` to `SmartCrew` | 60.1 KB | [Browse 239 Tools](./stacks/part-014.md) |
+| **Part 015** | 241 | `SmartDok` to `Tealdroid` | 60.1 KB | [Browse 241 Tools](./stacks/part-015.md) |
+| **Part 016** | 242 | `TeamGantt` to `Vade` | 60.1 KB | [Browse 242 Tools](./stacks/part-016.md) |
+| **Part 017** | 243 | `VagaFlix` to `ZH-Systems` | 60.1 KB | [Browse 243 Tools](./stacks/part-017.md) |
+| **Part 018** | 15 | `Zig Platform` to `Zé Porteiro` | 5.0 KB | [Browse 15 Tools](./stacks/part-018.md) |
 
 ---
 
-## Example AI Prompts
-
-- "List all open RFIs, submittals, and overdue pay applications across active job sites."
-- "Summarize lease expirations and rent roll delinquencies for the next 90 days across our properties."
-- "Compare subcontractor bid packages and flag missing insurance certificates before award."
-- "Review open HOA maintenance requests and vendor dispatch status across all communities."
-
----
-
-## Security, Permissions & Pricing
-
-- **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
-- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity timeline and instant 1-click disconnect.
-- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which software areas each user can view or update.
-- **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
-
----
-
-## Full UniversalMCP Vertical Repository Network (16,893 Free MCP Servers)
-
-- **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** - Flagship UniversalMCP Hub & A-Z Directory (16,893 Apps)
-- **[`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp)** - Convert Any OpenAPI, Swagger, or REST API to Remote MCP
-
-| Vertical Repository | Apps | Focus |
-|---|---:|---|
-| [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) | 905 | Accounting & ERP |
-| [`LancasterAgentic/ai-automation-mcp-servers`](https://github.com/LancasterAgentic/ai-automation-mcp-servers) | 1,841 | AI & Automation |
-| [`LancasterAgentic/business-operations-mcp-servers`](https://github.com/LancasterAgentic/business-operations-mcp-servers) | 341 | Business Operations & Vertical SaaS |
-| [`LancasterAgentic/communications-productivity-mcp-servers`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers) | 2,400 | Communications & Productivity |
-| [`LancasterAgentic/construction-real-estate-mcp-servers`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers) *(this repo)* | 186 | Construction & Real Estate |
-| [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) | 1,615 | CRM & Sales |
-| [`LancasterAgentic/customer-support-mcp-servers`](https://github.com/LancasterAgentic/customer-support-mcp-servers) | 333 | Customer Support & ITSM |
-| [`LancasterAgentic/data-analytics-bi-mcp-servers`](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers) | 963 | Data, Analytics & BI |
-| [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) | 1,943 | DevOps, Cloud & Security |
-| [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) | 626 | E-Commerce & Retail |
-| [`LancasterAgentic/education-lms-mcp-servers`](https://github.com/LancasterAgentic/education-lms-mcp-servers) | 266 | Education & LMS |
-| [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) | 395 | Field Service, Trades & Automotive |
-| [`LancasterAgentic/finance-fintech-mcp-servers`](https://github.com/LancasterAgentic/finance-fintech-mcp-servers) | 356 | Finance, FinTech & Insurance |
-| [`LancasterAgentic/healthcare-medical-mcp-servers`](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers) | 390 | Healthcare & Medical |
-| [`LancasterAgentic/hospitality-events-mcp-servers`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers) | 405 | Hospitality, Events & Leisure |
-| [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) | 644 | HR, Payroll & Recruiting |
-| [`LancasterAgentic/legal-compliance-mcp-servers`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers) | 281 | Legal & Compliance |
-| [`LancasterAgentic/logistics-supply-chain-mcp-servers`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers) | 196 | Logistics, Freight & Fleet |
-| [`LancasterAgentic/manufacturing-inventory-mcp-servers`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers) | 561 | Manufacturing, Inventory & Wholesale |
-| [`LancasterAgentic/marketing-analytics-mcp-servers`](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers) | 1,533 | Marketing & Growth |
-| [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) | 153 | Nonprofit, Fundraising & Civic |
-| [`LancasterAgentic/project-management-mcp-servers`](https://github.com/LancasterAgentic/project-management-mcp-servers) | 560 | Project Management & Workspaces |
-
----
-
-## Links & Legal
-
-- **Homepage:** [https://universalmcp.app](https://universalmcp.app)
-- **Full 16,893+ App Directory:** [https://universalmcp.app/directory/](https://universalmcp.app/directory/)
-- **Official MCP Registry:** [app.universalmcp/hub](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-- **Glama Connector Listing:** [glama.ai/mcp/connectors/app.universalmcp/hub](https://glama.ai/mcp/connectors/app.universalmcp/hub)
-- **Privacy Policy:** [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
-- **Terms of Service:** [https://universalmcp.app/terms](https://universalmcp.app/terms)
-- **Contact:** `ops@universalmcp.app`
-
-Operated by **Lancaster Agentic LLC**. Licensed under the [MIT License](./LICENSE).
+*Operated by **Lancaster Agentic LLC**. Universal MCP is an independent platform and is not affiliated with third-party software vendors listed in this catalog.*
