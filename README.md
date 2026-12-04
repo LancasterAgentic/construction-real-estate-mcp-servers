@@ -18,6 +18,27 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Construction & Real Estate by Business Sub-Category (11 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/construction-real-estate/](https://lancasteragentic.github.io/construction-real-estate/) and live at [https://universalmcp.app/category/construction-and-real-estate](https://universalmcp.app/category/construction-and-real-estate):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Construction ERP, Job Costing & GC Platforms](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/construction-erp-mcp-servers.md)** | 1,248 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/construction-erp/) |
+| **[Residential & Multifamily Property Management](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/property-management-mcp-servers.md)** | 596 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/property-management/) |
+| **[Construction Estimating, Bidding & Takeoff](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/estimating-takeoff-mcp-servers.md)** | 392 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/estimating-takeoff/) |
+| **[Commercial Real Estate (CRE) & Asset Management](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/commercial-real-estate-mcp-servers.md)** | 225 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/commercial-real-estate/) |
+| **[Residential Real Estate Brokerage & MLS](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/residential-brokerage-mls-mcp-servers.md)** | 680 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/residential-brokerage-mls/) |
+| **[Custom Home Builders & Remodeling](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/home-builders-remodeling-mcp-servers.md)** | 118 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/home-builders-remodeling/) |
+| **[HOA, Condo & Community Association Management](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/hoa-community-management-mcp-servers.md)** | 236 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/hoa-community-management/) |
+| **[Architecture, Engineering & AEC Design](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/architecture-engineering-aec-mcp-servers.md)** | 491 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/architecture-engineering-aec/) |
+| **[Specialty Subcontractors & Jobsite Field Ops](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/subcontractor-field-ops-mcp-servers.md)** | 264 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/subcontractor-field-ops/) |
+| **[Facilities, Space & Workplace Management](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/facilities-management-mcp-servers.md)** | 122 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/facilities-management/) |
+| **[Title, Escrow & Real Estate Closing](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers/blob/main/industries/title-escrow-closing-mcp-servers.md)** | 185 | [Docs Page](https://lancasteragentic.github.io/construction-real-estate/title-escrow-closing/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Construction & Real Estate Software Integrations
 
 | Software | Category | Description | Connect |
